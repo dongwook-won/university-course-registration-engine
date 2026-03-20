@@ -1,0 +1,31 @@
+# Build outputs
+out/
+target/
+build/
+*.class
+*.jar
+*.war
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+*.swp
+*.swo
+*~
+
+# Javadoc (regenerate with: javadoc -d doc -sourcepath src -subpackages project2 util)
+doc/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Local config
+.env
+.env.local
